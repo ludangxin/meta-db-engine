@@ -5,7 +5,7 @@ import com.ldx.meta.db.engine.provider.IdProviderForChangeSet;
 import lombok.Data;
 
 /**
- * TODO
+ * properties
  *
  * @author ludangxin
  * @since 2025/11/6
